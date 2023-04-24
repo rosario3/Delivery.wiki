@@ -34,6 +34,7 @@ Este documento descreve os detalhes sobre as características do software para a
 ## 3.1 Resumo da parte interessada
 
 |  Nome            |                     Descrição        |                      Responsabilidade |
+| ------------- | ------------- || ------------- | 
 | Equipe de desenvolvimento     |   Os Alunos do Campos de Angical do Piauí, da disciplina de Anál.Proj.Sist. |Desenvolver e Implementar o software.|
 | Equipe da humburgeria  |   proprietário e funcionários.  |validar solução e fornecer imformação sobre o a hamburgeria .
 |     Clientes  |         São os clientes de Angical e Região.        |validar solução sobre suas nessecidades.|
