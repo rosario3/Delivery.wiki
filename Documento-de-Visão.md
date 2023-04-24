@@ -3,7 +3,9 @@
 O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
 
 ## 1.2 **Escopo**
-Vendo os problemas da hamburgueria
+Apesar da disponilibidade de ferramentas digitais, os estabelecimentos de Delivery ainda possuem uma grande
+dificuldade para gerenciar seus pedidos.Que na grande maioria das vezes é controlado de forma manual ou gera
+um retrabalho.
 
 ## 1.3 **Visão geral**
 
@@ -39,13 +41,11 @@ Este documento descreve os detalhes sobre as características do software para a
 | Equipe da humburgeria  |   proprietário e funcionários.  |validar solução e fornecer imformação sobre o a hamburgeria .
 |     Clientes  |         São os clientes de Angical e Região.        |validar solução sobre suas nessecidades.|
 
-
-Apesar da disponilibidade de ferramentas digitais, os estabelecimentos de Delivery ainda possuem uma grande
-dificuldade para gerenciar seus pedidos.Que na grande maioria das vezes é controlado de forma manual ou gera
-um retrabalho.
-
-
-
+## 3.2 Principais necessidades da parte interessada
+|Necessidade  | Prioridade |Interesses|Solução atual|Solução proposta|
+| ------------- | ------------- |------------- |------------- |------------- |
+| | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 
