@@ -14,6 +14,7 @@ Este documento descreve os detalhes sobre as características do software para a
 # 2. **Posição**
 
 ## 2.1 Oportunidade de Negócios
+De formar 
 
 ## 2.2 Instrução do problema
 | O problema seria  | a dificuldade  no controle de pedidos na hamburgueria |
@@ -44,8 +45,8 @@ Este documento descreve os detalhes sobre as características do software para a
 ## 3.2 Principais necessidades da parte interessada
 |Necessidade  | Prioridade |Interesses|Solução atual|Solução proposta|
 | ------------- | ------------- |------------- |------------- |------------- |
-| | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| | Do Aplicativo | Content Cell  | Content Cell  | Content Cell  |
+| | Content Cell  |
 
 
 
