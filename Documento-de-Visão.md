@@ -14,7 +14,8 @@ Este documento descreve os detalhes sobre as características do software para a
 # 2. **Posição**
 
 ## 2.1 Oportunidade de Negócios
-De formar 
+
+Os progamadores estão proprodo um aplicativo para o dono da humburgeria.
 
 ## 2.2 Instrução do problema
 | O problema seria  | a dificuldade  no controle de pedidos na hamburgueria |
@@ -36,17 +37,19 @@ De formar
 
 ## 3.1 Resumo da parte interessada
 
-|  Nome| Descrição | Responsabilidade |
+
+|  Nome    | Descrição    | Responsabilidade |
 | ------------- | ------------- |------------- | 
-| Equipe de desenvolvimento     |   Os Alunos do Campos de Angical do Piauí, da disciplina de Anál.Proj.Sist. |Desenvolver e Implementar o software.|
+| Equipe de desenvolvimento     |   Os Alunos do Campos de Angical do Piauí, da disciplina de Anál.Proj.Sist.|Desenvolver e Implementar o software.|
 | Equipe da humburgeria  |   proprietário e funcionários.  |validar solução e fornecer imformação sobre o a hamburgeria .
 |     Clientes  |         São os clientes de Angical e Região.        |validar solução sobre suas nessecidades.|
 
-## 3.2 Principais necessidades da parte interessada
-|Necessidade  | Prioridade |Interesses|Solução atual|Solução proposta|
+
+## 3.2  Principais necessidades da parte interessada
+|Necessidade   | Prioridade  |Interesses  |Solução atual  |Solução proposta|
 | ------------- | ------------- |------------- |------------- |------------- |
-| | Do Aplicativo | Content Cell  | Content Cell  | Content Cell  |
-| | Content Cell  |
+| A principal nessecidade é do aplicativo  | Clientes   | região em geral. | Aplicativo |os promogadores estão propondo um software |
+| Responsavéis os Donos  | aplicativo |  principal os clientes,funcionários,e os donos.||aplicativo para a evolução||solução para  os cliente e melhorar a esperiencias deles quando foram pedidos seu lache.|
 
 
 
