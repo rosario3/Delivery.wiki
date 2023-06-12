@@ -40,7 +40,7 @@ Manter a o local de trabalho bem organizado |Sobre a compra dos ingredientes e h
 
  # 3. Visão Lógica
 
-  # **3.1 Classe**
+  # **3.1 Classe**    
 
 
 
