@@ -18,6 +18,8 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 
 # 2.1 Atores de Casos de Uso
+![antonia drawio](https://github.com/rosario3/Delivery/assets/127892815/0a32950b-ae94-4ad4-816f-01883ac7aa79)
+
 
 
 Ator | Descrição
